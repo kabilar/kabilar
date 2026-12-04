@@ -10,7 +10,7 @@ I'm Kabi, and I build scientific software to map the brain's connections and und
   </picture>
 </p>
 
-Some of the open resources I help build:
+A few things I work on:
 
 #### 🌐 Web apps & dashboards
 
