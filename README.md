@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Kabi, and I build scientific software to make brain data easier to share and reuse. The tools are currently used to map the brain's connections.
+I'm Kabi, and I build scientific software to make brain data easier to share and reuse. Right now, these tools help scientists map the brain's connections.
 
 <p align="center">
   <picture>
