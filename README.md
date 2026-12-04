@@ -15,6 +15,7 @@ A few things I currently work on:
 
 - [**DANDI Archive**](https://dandiarchive.org) · Publish and share neuroscience data
 - [**LINC Gallery**](https://gallery.lincbrain.org) · Interactive visualizations of LINC brain imaging data
+- [**LINC Dashboard**](https://dashboard.lincbrain.org) · Overview of LINC datasets on DANDI and the LINC data portal
 - [**DANDI Stats**](https://stats.dandiarchive.org) · Usage statistics for the DANDI Archive
 - [**DANDI + BICAN**](https://dandi.github.io/dandi-bican) · BRAIN Initiative Cell Atlas Network (BICAN) data on DANDI
 
@@ -27,5 +28,6 @@ A few things I currently work on:
 #### 🧠 Datasets
 
 - **DANDI [001278](https://dandiarchive.org/dandiset/001278) & [001372](https://dandiarchive.org/dandiset/001372)** · LINC multimodal imaging of brain circuits at high resolution
+- **DANDI [002048](https://dandiarchive.org/dandiset/002048)** · LINC light-sheet microscopy with ground-truth axon annotations
 
 📫 Find me on [LinkedIn](https://www.linkedin.com/in/kabilar) and [Google Scholar](https://scholar.google.com/citations?user=iqZUWaEAAAAJ), or email [kabi@mit.edu](mailto:kabi@mit.edu)
