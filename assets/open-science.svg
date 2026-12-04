@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-labelledby="title desc">
-  <title id="title">Supporting scientists in open science</title>
+  <title id="title">Supporting open science</title>
   <desc id="desc">Open data and open code flow through four steps: visualize, annotate, share, and publish.</desc>
 
   <defs>
@@ -60,7 +60,7 @@
 
   <!-- Heading -->
   <text x="48" y="64" class="eyebrow">OPEN SCIENCE</text>
-  <text x="48" y="104" class="title">Supporting scientists in open science</text>
+  <text x="48" y="104" class="title">Supporting open science</text>
   <text x="48" y="134" class="subtitle">Building tools for open data and open code</text>
 
   <!-- Inputs: Data and Code -->
