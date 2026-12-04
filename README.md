@@ -14,10 +14,10 @@ A few things I currently work on:
 #### 🌐 Web apps & dashboards
 
 - [**DANDI Archive**](https://dandiarchive.org) · Publish and share neuroscience data
-- [**LINC Gallery**](https://gallery.lincbrain.org) · Interactive visualizations of LINC brain imaging data
-- [**LINC Dashboard**](https://dashboard.lincbrain.org) · Overview of all LINC datasets
 - [**DANDI Stats**](https://stats.dandiarchive.org) · Usage statistics for the DANDI Archive
 - [**DANDI + BICAN**](https://dandi.github.io/dandi-bican) · BRAIN Initiative Cell Atlas Network (BICAN) data on DANDI
+- [**LINC Gallery**](https://gallery.lincbrain.org) · Interactive visualizations of LINC brain imaging data
+- [**LINC Dashboard**](https://dashboard.lincbrain.org) · Overview of all LINC datasets
 
 #### 🗂️ Data formats & tools
 
