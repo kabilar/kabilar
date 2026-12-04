@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="900" height="214" role="img" aria-labelledby="title desc">
+  <title id="title">Accelerating open science</title>
+  <desc id="desc">Four linked steps: share, publish, visualize, and annotate.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1426"/>
+      <stop offset="1" stop-color="#1c1840"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 30px; font-weight: 700; fill: #f8fafc; }
+    .label { font-size: 15px; font-weight: 600; fill: #e2e8f0; text-anchor: middle; }
+    .icon { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Background -->
+  <rect width="900" height="214" rx="20" fill="url(#bg)"/>
+
+  <!-- Heading -->
+  <text x="48" y="70" class="title">Accelerating open science</text>
+
+  <!-- A quiet line links the steps, with no direction -->
+  <line x1="149" y1="134" x2="752" y2="134" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Step 1: Share -->
+  <g transform="translate(149 134)">
+    <circle r="27" fill="#121a33" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(-12 -12)" class="icon" stroke="#38bdf8">
+      <circle cx="17.5" cy="5.5" r="2.5"/>
+      <circle cx="6.5" cy="12" r="2.5"/>
+      <circle cx="17.5" cy="18.5" r="2.5"/>
+      <path d="M8.7 10.7l6.6-3.9"/>
+      <path d="M8.7 13.3l6.6 3.9"/>
+    </g>
+    <text y="53" class="label">Share</text>
+  </g>
+
+  <!-- Step 2: Publish -->
+  <g transform="translate(350 134)">
+    <circle r="27" fill="#121a33" stroke="#c084fc" stroke-width="2.5"/>
+    <g transform="translate(-12 -12)" class="icon" stroke="#c084fc">
+      <path d="M12 6.5C9.5 5 6.5 4.5 3 5v13.5c3.5-.5 6.5 0 9 1.5 2.5-1.5 5.5-2 9-1.5V5c-3.5-.5-6.5 0-9 1.5z"/>
+      <path d="M12 6.5V20"/>
+    </g>
+    <text y="53" class="label">Publish</text>
+  </g>
+
+  <!-- Step 3: Visualize -->
+  <g transform="translate(551 134)">
+    <circle r="27" fill="#121a33" stroke="#2dd4bf" stroke-width="2.5"/>
+    <g transform="translate(-12 -12)" class="icon" stroke="#2dd4bf">
+      <path d="M4 4v16h16"/>
+      <path d="M7.5 15l3.5-4.5 3 3 5-6.5"/>
+    </g>
+    <text y="53" class="label">Visualize</text>
+  </g>
+
+  <!-- Step 4: Annotate -->
+  <g transform="translate(752 134)">
+    <circle r="27" fill="#121a33" stroke="#fbbf24" stroke-width="2.5"/>
+    <g transform="translate(-12 -12)" class="icon" stroke="#fbbf24">
+      <path d="M4 20h4L19 9l-4-4L4 16z"/>
+      <path d="M13 7l4 4"/>
+    </g>
+    <text y="53" class="label">Annotate</text>
+  </g>
+</svg>
