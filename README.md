@@ -20,6 +20,6 @@ I'm Kabi, and I build scientific software to map the brain's connections and und
 
 #### 🧠 Datasets
 
-- [**DANDI:001278**](https://dandiarchive.org/dandiset/001278) and [**DANDI:001372**](https://dandiarchive.org/dandiset/001372) · LINC imaging of brain circuits targeted by deep brain stimulation
+- **DANDI [001278](https://dandiarchive.org/dandiset/001278) & [001372](https://dandiarchive.org/dandiset/001372)** · LINC imaging of brain circuits targeted by deep brain stimulation
 
 📫 Find me on [LinkedIn](https://www.linkedin.com/in/kabilar) and [Google Scholar](https://scholar.google.com/citations?user=iqZUWaEAAAAJ), or email [kabi@mit.edu](mailto:kabi@mit.edu)
