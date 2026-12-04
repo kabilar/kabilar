@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-labelledby="title desc">
   <title id="title">Accelerating open science</title>
-  <desc id="desc">Building open-source tools that enable open data sharing. Four steps: visualize, annotate, share, and publish.</desc>
+  <desc id="desc">Open-source tools for open data sharing. Four steps: visualize, annotate, share, and publish.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -24,7 +24,7 @@
 
   <!-- Heading -->
   <text x="48" y="70" class="title">Accelerating open science</text>
-  <text x="48" y="100" class="subtitle">Building <tspan class="code">open-source tools</tspan> that enable <tspan class="data">open data</tspan> sharing</text>
+  <text x="48" y="100" class="subtitle"><tspan class="code">Open-source tools</tspan> for <tspan class="data">open data</tspan> sharing</text>
 
   <!-- Step 1: Visualize -->
   <g transform="translate(149 164)">
