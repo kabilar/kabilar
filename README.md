@@ -28,8 +28,6 @@ A few things I currently work on:
 #### 🧠 Datasets
 
 - **LINC multimodal imaging of brain circuits at high resolution**
-  - [DANDI 001278](https://dandiarchive.org/dandiset/001278)
-  - [DANDI 001372](https://dandiarchive.org/dandiset/001372)
-  - [DANDI 002048](https://dandiarchive.org/dandiset/002048)
+  - [DANDI 001278](https://dandiarchive.org/dandiset/001278) · [DANDI 001372](https://dandiarchive.org/dandiset/001372) · [DANDI 002048](https://dandiarchive.org/dandiset/002048)
 
 📫 Find me on [LinkedIn](https://www.linkedin.com/in/kabilar) and [Google Scholar](https://scholar.google.com/citations?user=iqZUWaEAAAAJ), or email [kabi@mit.edu](mailto:kabi@mit.edu)
