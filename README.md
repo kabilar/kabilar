@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-My name is Kabi, and I build software to improve our understanding of the brain.
+My name is Kabi, and I build scientific software to improve our understanding of connections in the brain and how therapies can improve brain health.
 
 <p align="center">
   <img src="assets/open-science.svg" width="100%" alt="Supporting open science: open data and open code flow through visualize, annotate, share, and publish">
@@ -20,8 +20,8 @@ My name is Kabi, and I build software to improve our understanding of the brain.
 
 - [**NIfTI-Zarr**](https://github.com/neuroscales/nifti-zarr) · Specification for storing NIfTI images in Zarr
 - [**nifti-zarr-py**](https://github.com/neuroscales/nifti-zarr-py) · Python implementation of NIfTI-Zarr
+- [**linc-convert**](https://github.com/lincbrain/linc-convert) · Convert microscopy data to OME-Zarr and NIfTI-Zarr
 
 #### 🧠 Datasets
 
-- [**LINC Human Data**](https://dandiarchive.org/dandiset/001278) · Human brain imaging data on the DANDI Archive
-- [**LINC Macaque Data**](https://dandiarchive.org/dandiset/001372) · Macaque brain imaging data on the DANDI Archive
+- **LINC Data** · Brain imaging datasets on the DANDI Archive ([001278](https://dandiarchive.org/dandiset/001278), [001372](https://dandiarchive.org/dandiset/001372))
