@@ -9,7 +9,6 @@ My name is Kabi, and I build software to improve our understanding of the brain.
 #### 🌐 Web apps
 
 - [**DANDI Archive**](https://dandiarchive.org) · Publish and share neurophysiology data
-- [**LINC**](https://lincbrain.org) · Map large-scale connections in the brain
 
 #### 📊 Dashboards
 
