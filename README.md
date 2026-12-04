@@ -21,7 +21,7 @@ Some of the open resources I help build:
 
 #### 🗂️ Data formats & tools
 
-- [**BIDS**](https://github.com/bids-standard/bids-specification) · Brain Imaging Data Structure, a standard for organizing neuroimaging data
+- [**BIDS**](https://bids-specification.readthedocs.io) · Brain Imaging Data Structure, a standard for organizing neuroimaging data
 - [**nifti-zarr-py**](https://github.com/neuroscales/nifti-zarr-py) · Convert NIfTI images to and from [NIfTI-Zarr](https://github.com/neuroscales/nifti-zarr) in Python
 - [**linc-convert**](https://github.com/lincbrain/linc-convert) · Convert microscopy data to OME-Zarr and NIfTI-Zarr
 
