@@ -6,7 +6,7 @@ I'm Kabi, and I build scientific software to make brain data easier to share and
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/open-science-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/open-science-light.svg">
-    <img src="assets/open-science-dark.svg" width="100%" alt="Accelerating open science: open-source tools that make brain data easier to share and reuse. Share, publish, visualize, and annotate.">
+    <img src="assets/open-science-dark.svg" width="100%" alt="Accelerating open science: share, publish, visualize, and annotate.">
   </picture>
 </p>
 

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="900" height="214" role="img" aria-labelledby="title desc">
   <title id="title">Accelerating open science</title>
-  <desc id="desc">Open-source tools that make brain data easier to share and reuse. Four linked steps: share, publish, visualize, and annotate.</desc>
+  <desc id="desc">Four linked steps: share, publish, visualize, and annotate.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -12,23 +12,21 @@
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .title { font-size: 30px; font-weight: 700; fill: #f8fafc; }
-    .subtitle { font-size: 16px; fill: #94a3b8; }
     .label { font-size: 15px; font-weight: 600; fill: #e2e8f0; text-anchor: middle; }
     .icon { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   </style>
 
   <!-- Background -->
-  <rect width="900" height="244" rx="20" fill="url(#bg)"/>
+  <rect width="900" height="214" rx="20" fill="url(#bg)"/>
 
   <!-- Heading -->
   <text x="48" y="70" class="title">Accelerating open science</text>
-  <text x="48" y="100" class="subtitle">Open-source tools that make brain data easier to share and reuse</text>
 
   <!-- A quiet line links the steps, with no direction -->
-  <line x1="149" y1="164" x2="752" y2="164" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="149" y1="134" x2="752" y2="134" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
 
   <!-- Step 1: Share -->
-  <g transform="translate(149 164)">
+  <g transform="translate(149 134)">
     <circle r="27" fill="#121a33" stroke="#38bdf8" stroke-width="2.5"/>
     <g transform="translate(-12 -12)" class="icon" stroke="#38bdf8">
       <circle cx="17.5" cy="5.5" r="2.5"/>
@@ -41,7 +39,7 @@
   </g>
 
   <!-- Step 2: Publish -->
-  <g transform="translate(350 164)">
+  <g transform="translate(350 134)">
     <circle r="27" fill="#121a33" stroke="#c084fc" stroke-width="2.5"/>
     <g transform="translate(-12 -12)" class="icon" stroke="#c084fc">
       <path d="M12 6.5C9.5 5 6.5 4.5 3 5v13.5c3.5-.5 6.5 0 9 1.5 2.5-1.5 5.5-2 9-1.5V5c-3.5-.5-6.5 0-9 1.5z"/>
@@ -51,7 +49,7 @@
   </g>
 
   <!-- Step 3: Visualize -->
-  <g transform="translate(551 164)">
+  <g transform="translate(551 134)">
     <circle r="27" fill="#121a33" stroke="#2dd4bf" stroke-width="2.5"/>
     <g transform="translate(-12 -12)" class="icon" stroke="#2dd4bf">
       <path d="M4 4v16h16"/>
@@ -61,7 +59,7 @@
   </g>
 
   <!-- Step 4: Annotate -->
-  <g transform="translate(752 164)">
+  <g transform="translate(752 134)">
     <circle r="27" fill="#121a33" stroke="#fbbf24" stroke-width="2.5"/>
     <g transform="translate(-12 -12)" class="icon" stroke="#fbbf24">
       <path d="M4 20h4L19 9l-4-4L4 16z"/>
