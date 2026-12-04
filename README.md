@@ -22,4 +22,4 @@ I'm Kabi, and I build scientific software to map the brain's connections and und
 
 - [**DANDI:001278**](https://dandiarchive.org/dandiset/001278) and [**DANDI:001372**](https://dandiarchive.org/dandiset/001372) · LINC brain imaging datasets on the DANDI Archive
 
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/kabilar)
+📫 Find me on [LinkedIn](https://www.linkedin.com/in/kabilar) and [Google Scholar](https://scholar.google.com/scholar?q=Kabilar+Gunalan)
