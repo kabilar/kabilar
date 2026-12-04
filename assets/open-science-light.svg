@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-labelledby="title desc">
   <title id="title">Accelerating open science</title>
-  <desc id="desc">Open-source tools that make brain data easy to share and reuse. Four linked steps: share, publish, visualize, and annotate.</desc>
+  <desc id="desc">Open-source tools that make brain data easier to share and reuse. Four linked steps: share, publish, visualize, and annotate.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -23,7 +23,7 @@
 
   <!-- Heading -->
   <text x="48" y="70" class="title">Accelerating open science</text>
-  <text x="48" y="100" class="subtitle">Open-source tools that make brain data easy to share and reuse</text>
+  <text x="48" y="100" class="subtitle">Open-source tools that make brain data easier to share and reuse</text>
 
   <!-- A quiet line links the steps, with no direction -->
   <line x1="149" y1="164" x2="752" y2="164" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="2"/>
