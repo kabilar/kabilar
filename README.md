@@ -12,7 +12,7 @@ My name is Kabi, and I build scientific software to improve our understanding of
 
 #### 📊 Dashboards
 
-- [**LINC Gallery**](https://gallery.lincbrain.org) · Explore visualizations of LINC brain data
+- [**LINC Gallery**](https://gallery.lincbrain.org) · Interactive visualizations of LINC brain imaging data
 - [**DANDI Stats**](https://stats.dandiarchive.org) · Usage statistics for the DANDI Archive
 - [**DANDI + BICAN**](https://dandi.github.io/dandi-bican) · BRAIN Initiative Cell Atlas Network (BICAN) data on DANDI
 
