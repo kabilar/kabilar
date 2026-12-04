@@ -18,8 +18,7 @@ My name is Kabi, and I build scientific software to improve our understanding of
 
 #### 🗂️ Data formats
 
-- [**NIfTI-Zarr**](https://github.com/neuroscales/nifti-zarr) · Specification for storing NIfTI images in Zarr
-- [**nifti-zarr-py**](https://github.com/neuroscales/nifti-zarr-py) · Python implementation of NIfTI-Zarr
+- [**NIfTI-Zarr**](https://github.com/neuroscales/nifti-zarr) · Specification for storing NIfTI images in Zarr, with a [Python implementation](https://github.com/neuroscales/nifti-zarr-py)
 - [**linc-convert**](https://github.com/lincbrain/linc-convert) · Convert microscopy data to OME-Zarr and NIfTI-Zarr
 
 #### 🧠 Datasets
