@@ -6,6 +6,8 @@ I'm Kabi, and I build scientific software to map the brain's connections and und
   <img src="assets/open-science.svg" width="100%" alt="Accelerating open science: open-source tools that make brain data easy to share and reuse. Share, publish, visualize, and annotate.">
 </p>
 
+I contribute to the following resources:
+
 #### 🌐 Web apps & dashboards
 
 - [**DANDI Archive**](https://dandiarchive.org) · Publish and share neuroscience data
