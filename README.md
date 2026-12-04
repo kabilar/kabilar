@@ -18,7 +18,7 @@ I'm Kabi, and I build scientific software to map the brain's connections and und
 
 #### 🗂️ Data formats
 
-- [**NIfTI-Zarr**](https://github.com/neuroscales/nifti-zarr) · Specification for storing NIfTI images in Zarr, with a [Python implementation](https://github.com/neuroscales/nifti-zarr-py)
+- [**nifti-zarr-py**](https://github.com/neuroscales/nifti-zarr-py) · Convert NIfTI images to and from [NIfTI-Zarr](https://github.com/neuroscales/nifti-zarr) in Python
 - [**linc-convert**](https://github.com/lincbrain/linc-convert) · Convert microscopy data to OME-Zarr and NIfTI-Zarr
 
 #### 🧠 Datasets
