@@ -3,7 +3,7 @@
 I'm Kabi, and I build scientific software to map the brain's connections and understand how therapies improve brain health.
 
 <p align="center">
-  <img src="assets/open-science.svg" width="100%" alt="Accelerating open science: build open-source tools that enable open data sharing. Visualize, annotate, share, and publish.">
+  <img src="assets/open-science.svg" width="100%" alt="Accelerating open science: building open-source tools that enable open data sharing. Visualize, annotate, share, and publish.">
 </p>
 
 #### 🌐 Web apps
