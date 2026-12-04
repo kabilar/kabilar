@@ -1,17 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 294" width="900" height="294" role="img" aria-labelledby="title desc">
-  <title id="title">Supporting open science</title>
-  <desc id="desc">Open data and open code flow through four steps: visualize, annotate, share, and publish.</desc>
+  <title id="title">Accelerating open science</title>
+  <desc id="desc">Two strands, data and code, braid together through four steps: visualize, annotate, share, and publish.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1426"/>
       <stop offset="1" stop-color="#1c1840"/>
-    </linearGradient>
-    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="290" y1="0" x2="785" y2="0">
-      <stop offset="0" stop-color="#2dd4bf"/>
-      <stop offset="0.35" stop-color="#fbbf24"/>
-      <stop offset="0.65" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#c084fc"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
       <stop offset="0" stop-color="#6366f1" stop-opacity="0.28"/>
@@ -23,17 +17,18 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .title { font-size: 32px; font-weight: 700; fill: #f8fafc; }
     .subtitle { font-size: 16px; fill: #94a3b8; }
+    .data { fill: #2dd4bf; font-weight: 700; }
+    .code { fill: #c084fc; font-weight: 700; }
     .label { font-size: 16px; font-weight: 600; fill: #f1f5f9; text-anchor: middle; }
     .pill-text { font-size: 15px; font-weight: 600; fill: #e2e8f0; }
     .icon { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .net line { stroke: #a5b4fc; stroke-width: 1.2; }
     .net circle { fill: #a5b4fc; }
-    .flow { fill: none; stroke: url(#flow); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 2 9; animation: dash 1.4s linear infinite; }
-    .feed { fill: none; stroke: #64748b; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 2 9; animation: dash 1.4s linear infinite; }
+    .strand { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 2 8; animation: dash 1.4s linear infinite; }
     .pulse { animation: pulse 3s ease-in-out infinite; }
-    @keyframes dash { to { stroke-dashoffset: -22; } }
+    @keyframes dash { to { stroke-dashoffset: -20; } }
     @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.9; } }
-    @media (prefers-reduced-motion: reduce) { .flow, .feed, .pulse { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .strand, .pulse { animation: none; } }
   </style>
 
   <!-- Background -->
@@ -58,14 +53,16 @@
   </g>
 
   <!-- Heading -->
-  <text x="48" y="78" class="title">Supporting open science</text>
-  <text x="48" y="108" class="subtitle">Building tools for open data and open code</text>
+  <text x="48" y="78" class="title">Accelerating open science</text>
+  <text x="48" y="108" class="subtitle">Building tools for <tspan class="data">open data</tspan> and <tspan class="code">open code</tspan></text>
 
-  <!-- Workflow (shifted up to sit under the heading) -->
-  <g transform="translate(0 -26)">
+  <!-- Data and code strands, braided through every step -->
+  <path class="strand" stroke="#2dd4bf" d="M172 170 C 222 170, 246 194, 290 194 C 345 162, 400 162, 455 194 C 510 226, 565 226, 620 194 C 675 162, 730 162, 785 194"/>
+  <path class="strand" stroke="#c084fc" d="M172 218 C 222 218, 246 194, 290 194 C 345 226, 400 226, 455 194 C 510 162, 565 162, 620 194 C 675 226, 730 226, 785 194"/>
+
   <!-- Inputs: Data and Code -->
-  <g transform="translate(48 177)">
-    <rect width="116" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(48 151)">
+    <rect width="116" height="38" rx="19" fill="#2dd4bf" fill-opacity="0.08" stroke="#2dd4bf" stroke-opacity="0.55"/>
     <g transform="translate(14 8) scale(0.92)" class="icon" stroke="#2dd4bf">
       <ellipse cx="12" cy="5.5" rx="7" ry="2.8"/>
       <path d="M5 5.5v13c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-13"/>
@@ -73,8 +70,8 @@
     </g>
     <text x="48" y="24.5" class="pill-text">Data</text>
   </g>
-  <g transform="translate(48 225)">
-    <rect width="116" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(48 199)">
+    <rect width="116" height="38" rx="19" fill="#c084fc" fill-opacity="0.08" stroke="#c084fc" stroke-opacity="0.55"/>
     <g transform="translate(14 8) scale(0.92)" class="icon" stroke="#c084fc">
       <path d="M8 7l-5 5 5 5"/>
       <path d="M16 7l5 5-5 5"/>
@@ -83,17 +80,9 @@
     <text x="48" y="24.5" class="pill-text">Code</text>
   </g>
 
-  <!-- Feeds into the workflow -->
-  <path class="feed" d="M172 196 C 214 196, 214 220, 248 220"/>
-  <path class="feed" d="M172 244 C 214 244, 214 220, 248 220"/>
-
-  <!-- Workflow connectors -->
-  <path class="flow" d="M332 220 H 413"/>
-  <path class="flow" d="M497 220 H 578"/>
-  <path class="flow" d="M662 220 H 743"/>
-
   <!-- Step 1: Visualize -->
-  <g transform="translate(290 220)">
+  <g transform="translate(290 194)">
+    <circle r="34" fill="#121a33"/>
     <circle r="34" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-width="2"/>
     <g transform="translate(-14.4 -14.4) scale(1.2)" class="icon" stroke="#2dd4bf">
       <path d="M4 4v16h16"/>
@@ -103,7 +92,8 @@
   </g>
 
   <!-- Step 2: Annotate -->
-  <g transform="translate(455 220)">
+  <g transform="translate(455 194)">
+    <circle r="34" fill="#121a33"/>
     <circle r="34" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24" stroke-width="2"/>
     <g transform="translate(-14.4 -14.4) scale(1.2)" class="icon" stroke="#fbbf24">
       <path d="M4 20h4L19 9l-4-4L4 16z"/>
@@ -113,7 +103,8 @@
   </g>
 
   <!-- Step 3: Share -->
-  <g transform="translate(620 220)">
+  <g transform="translate(620 194)">
+    <circle r="34" fill="#121a33"/>
     <circle r="34" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="2"/>
     <g transform="translate(-14.4 -14.4) scale(1.2)" class="icon" stroke="#38bdf8">
       <circle cx="17.5" cy="5.5" r="2.5"/>
@@ -126,13 +117,13 @@
   </g>
 
   <!-- Step 4: Publish -->
-  <g transform="translate(785 220)">
+  <g transform="translate(785 194)">
+    <circle r="34" fill="#121a33"/>
     <circle r="34" fill="#c084fc" fill-opacity="0.12" stroke="#c084fc" stroke-width="2"/>
     <g transform="translate(-14.4 -14.4) scale(1.2)" class="icon" stroke="#c084fc">
       <path d="M12 6.5C9.5 5 6.5 4.5 3 5v13.5c3.5-.5 6.5 0 9 1.5 2.5-1.5 5.5-2 9-1.5V5c-3.5-.5-6.5 0-9 1.5z"/>
       <path d="M12 6.5V20"/>
     </g>
     <text y="64" class="label">Publish</text>
-  </g>
   </g>
 </svg>
